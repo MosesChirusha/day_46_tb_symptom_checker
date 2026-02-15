@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>TB Symptom Checker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>TB Symptom Checker</h1>
+<p class="subtitle">
+This tool is for awareness only — it does not diagnose disease.
+If you are concerned, please visit a health facility.
+</p>
+
+<div class="card">
+
+<form id="tbForm">
+
+<div class="q">
+<label>Persistent cough lasting more than 2 weeks?</label>
+<select data-weight="3">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+</div>
+
+<div class="q">
+<label>Coughing blood or sputum?</label>
+<select data-weight="4">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+</div>
+
+<div class="q">
+<label>Unexplained weight loss?</label>
+<select data-weight="2">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+</div>
+
+<div class="q">
+<label>Night sweats?</label>
+<select data-weight="2">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+</div>
+
+<div class="q">
+<label>Persistent fever?</label>
+<select data-weight="2">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+</div>
+
+<div class="q">
+<label>Chest pain when breathing or coughing?</label>
+<select data-weight="2">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+</div>
+
+<div class="q">
+<label>Close contact with a TB patient?</label>
+<select data-weight="3">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+</div>
+
+<button type="button" onclick="checkTB()">Check Symptoms</button>
+
+</form>
+
+<div id="result" class="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
